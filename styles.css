@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    color: #FFFFFF;
+}
+
+/* Desktop Frame Base Styles */
+.desktop-frame {
+    width: 100vw;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hero Section - Desktop Frame 1 */
+.hero-section {
+    background: linear-gradient(180deg, rgba(188, 195, 221, 1) 82%, rgba(255, 255, 255, 1) 100%);
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.portfolio-title {
+    font-family: 'Jacques Francois Shadow', serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.32;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.name-title {
+    font-family: 'Jacques Francois Shadow', serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.32;
+    color: #FFFFFF;
+    margin-bottom: 2rem;
+}
+
+.arrow-right {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+}
+
+.hero-images {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.image-1 {
+    position: absolute;
+    left: -128px;
+    top: 376px;
+    width: 593.13px;
+    height: 593.13px;
+    background: url('images/hero-image-1.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-2 {
+    position: absolute;
+    right: 1px;
+    top: -31px;
+    width: 430px;
+    height: 430px;
+    background: url('images/hero-image-2.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-3 {
+    position: absolute;
+    right: 61px;
+    top: 467px;
+    width: 458.73px;
+    height: 458.73px;
+    background: url('images/hero-image-3.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-4 {
+    position: absolute;
+    left: -182px;
+    top: -85px;
+    width: 498.6px;
+    height: 498.6px;
+    background: url('images/hero-image-3.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-5 {
+    position: absolute;
+    left: 337px;
+    top: 18px;
+    width: 512px;
+    height: 512px;
+    background: url('images/hero-image-3.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-6 {
+    position: absolute;
+    left: 345px;
+    top: 672px;
+    width: 593.13px;
+    height: 593.13px;
+    background: url('images/hero-image-3.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.image-7 {
+    position: absolute;
+    right: -127px;
+    bottom: -64px;
+    width: 512px;
+    height: 512px;
+    background: url('images/hero-image-3.png') center/cover;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+/* About Section - Desktop Frame 2 */
+.about-section {
+    background: linear-gradient(180deg, rgba(188, 195, 221, 1) 85%, rgba(255, 255, 255, 1) 100%);
+    flex-direction: row;
+    padding: 2rem;
+    gap: 4rem;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.about-text {
+    flex: 1 1 auto;
+    padding-right: 1rem;
+}
+
+.about-text p {
+    font-family: 'Jacques Francois', serif;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 1.32;
+    color: #FFFFFF;
+    text-align: left;
+}
+
+.about-image {
+    flex: 0 0 auto;
+    width: 240px; /* passport width */
+    height: 320px; /* passport height ratio */
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+.navigation-arrows {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+/* Ensure icons inside navigation are clickable */
+.navigation-arrows * {
+    pointer-events: auto;
+}
+
+.arrow-left {
+    position: absolute;
+    left: 86px;
+    top: 64px;
+}
+
+.medal-icon {
+    position: absolute;
+    right: 120px;
+    bottom: 94px;
+}
+
+.resume-icon {
+    position: absolute;
+    right: 202px;
+    bottom: 101px;
+}
+
+.about-icon { display: none; }
+
+/* Resume Section - Desktop Frame 3 */
+.resume-section {
+    /* Deeper purple with a subtle white touch at bottom for readability */
+    background: linear-gradient(180deg, #8182C5 0%, #8182C5 85%, rgba(255,255,255,0.08) 100%);
+    flex-direction: column;
+    padding: 2rem;
+    max-width: 595px;
+    margin: 0 auto;
+    min-height: 842px;
+}
+
+.resume-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.resume-text {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.resume-text h3 {
+    font-family: 'Jacques Francois Shadow', serif;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.resume-text h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 1.5rem 0 0.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.resume-text p {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    line-height: 1.21;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.resume-text strong {
+    font-weight: 600;
+}
+
+.resume-arrow {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+}
+
+/* Certificate Section - Desktop Frame 4 */
+.certificate-section {
+    background: #FFFFFF;
+    flex-direction: column;
+    padding: 2rem;
+    position: relative;
+    min-height: auto;
+}
+
+.certificate-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+}
+
+.home-icons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+/* Ensure home icons are clickable */
+.home-icons * {
+    pointer-events: auto;
+}
+
+.home-icon {
+    position: absolute;
+}
+
+.home-icon:first-child {
+    left: 590px;
+    top: 366px;
+}
+
+.home-icon:last-child {
+    right: 107px;
+    bottom: 64px;
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+    .desktop-frame {
+        width: 100vw;
+        min-height: 100vh;
+    }
+    
+    /* Keep hero images unscaled to match Figma exactly */
+    .hero-section {
+        overflow: hidden;
+    }
+    .hero-images {
+        transform: none;
+        transform-origin: center top;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-text p {
+        font-size: 24px;
+    }
+    
+    .resume-section {
+        max-width: 100%;
+        padding: 1rem;
+    }
+    
+    .certificate-image {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .name-title {
+        font-size: 28px;
+    }
+    
+    /* Keep hero images unscaled to preserve Figma proportions */
+    .hero-section {
+        overflow: hidden;
+    }
+    .hero-images {
+        transform: none;
+        transform-origin: center top;
+    }
+    
+    .about-text p {
+        font-size: 18px;
+    }
+    
+    .resume-text {
+        padding: 1rem;
+    }
+    
+    .resume-text h3 {
+        font-size: 20px;
+    }
+    
+    .resume-text h4 {
+        font-size: 12px;
+    }
+    
+    .resume-text p {
+        font-size: 10px;
+    }
+}
+
+/* Animation and Hover Effects */
+.arrow-right,
+.arrow-left,
+.medal-icon,
+.resume-icon,
+.about-icon,
+.home-icon {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.arrow-right:hover,
+.arrow-left:hover,
+.medal-icon:hover,
+.resume-icon:hover,
+.about-icon:hover,
+.home-icon:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+.image-1,
+.image-2,
+.image-3,
+.image-4,
+.image-5,
+.image-6,
+.image-7,
+.profile-image {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-1:hover,
+.image-2:hover,
+.image-3:hover,
+.image-4:hover,
+.image-5:hover,
+.image-6:hover,
+.image-7:hover,
+.profile-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* Smooth scrolling between sections */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8182C5;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6366f1;
+}
